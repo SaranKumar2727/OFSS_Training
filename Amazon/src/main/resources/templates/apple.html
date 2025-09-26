@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e0eafc, #cfdef3);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 1200px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .price {
+      font-weight: bold;
+      color: #0071e3;
+    }
+    a {
+      text-decoration: none;
+      color: #0071e3;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Apple</h1>
+  <p>Discover elegance, simplicity, and revolutionary products that redefine user experience.</p>
+  <div class="products">
+    <div class="card">
+      <h3>Apple iMac M1 (Silver)</h3>
+      <p>8GB RAM, 256GB SSD, 24-inch display</p>
+      <p class="price">₹139,900</p>
+      <a href="https://www.croma.com/apple-imac-mgpc3hn-a-m1-chip-macos-big-sur-8gb-ram-256gb-ssd-apple-8-core-gpu-60-96cm-24-inches-silver-/p/234340" target="_blank">View Product</a>
+    </div>
+    <div class="card">
+      <h3>Apple AirPods Pro (2nd Gen)</h3>
+      <p>True wireless, noise cancellation, MagSafe case</p>
+      <p class="price">₹22,990</p>
+      <a href="https://www.reliancedigital.in/product/apple-airpods-pro-2nd-gen-usb-c-type-with-magsafe-charging-case-true-wireless-with-active-noise-cancellation-touch-control-ip54-dust-sweat-and-water-resistant-bluetooth-v53-upto-30-hrs-of-playtime-white-lmho1u-7533663" target="_blank">View Product</a>
+    </div>
+    <div class="card">
+      <h3>AppleCare+ for HomePod</h3>
+      <p>Extended warranty and expert support</p>
+      <p class="price">₹3,900</p>
+      <a href="https://www.apple.com/in/shop/product/S6442HN/A/applecare-for-homepod" target="_blank">View Product</a>
+    </div>
+  </div>
+</body>
+</html>
